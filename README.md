@@ -1,9 +1,9 @@
 <!-- Neural Core: original profile graphics, generated from scripts/generate.cjs. -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img width="900" alt="Ravisha Rathod | B.Tech CSE, Artificial Intelligence & Machine Learning" src="assets/hero-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neon-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/neon-hero-light.svg">
+  <img width="900" alt="Ravisha Rathod | B.Tech CSE, Artificial Intelligence & Machine Learning" src="assets/neon-hero-light.svg">
 </picture>
 </div>
 
@@ -12,15 +12,15 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 [GitHub](https://github.com/ravisha-exe) · [LeetCode](https://leetcode.com/u/Ravisha3110/) · [Explore my repositories](https://github.com/ravisha-exe?tab=repositories)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
-  <img width="900" alt="Neural architecture: AI and ML, data and NLP, algorithms and DSA, cloud and APIs, cybersecurity" src="assets/architecture-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neon-architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/neon-architecture-light.svg">
+  <img width="900" alt="Neural architecture: AI and ML, data and NLP, algorithms and DSA, cloud and APIs, cybersecurity" src="assets/neon-architecture-light.svg">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-  <img width="900" alt="Research and engineering: IBM Granite Research Agent and Developer API Suite" src="assets/projects-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neon-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/neon-projects-light.svg">
+  <img width="900" alt="Research and engineering: IBM Granite Research Agent and Developer API Suite" src="assets/neon-projects-light.svg">
 </picture>
 
 | Selected project | Explore |
@@ -32,9 +32,9 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 | **SOC** — Security-focused engineering project | [Source ↗](https://github.com/ravisha-exe/SOC) |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/api-map-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/api-map-light.svg">
-  <img width="900" alt="API constellation: coding and development, AI ecosystem, and import tools" src="assets/api-map-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neon-api-map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/neon-api-map-light.svg">
+  <img width="900" alt="API constellation: coding and development, AI ecosystem, and import tools" src="assets/neon-api-map-light.svg">
 </picture>
 
 ### Developer API suite
@@ -57,9 +57,9 @@ Explore the **live interfaces** or inspect the independent repositories and API 
 <sub>Independent projects; not affiliated with the upstream platforms. Only available public or user-supplied data is shown.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/learning-dna-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/learning-dna-light.svg">
-  <img width="900" alt="Learning DNA: actual daily GitHub contribution city and LeetCode problem-solving statistics" src="assets/learning-dna-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neon-learning-dna-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/neon-learning-dna-light.svg">
+  <img width="900" alt="Learning DNA: actual daily GitHub contribution city and LeetCode problem-solving statistics" src="assets/neon-learning-dna-light.svg">
 </picture>
 
 [Explore GitHub activity ↗](https://githubapi.devhubx.workers.dev/?user=ravisha-exe) · [Explore LeetCode profile ↗](https://leetcode.com/u/Ravisha3110/) · [Refresh history](https://github.com/ravisha-exe/ravisha-exe/actions/workflows/refresh.yml)
